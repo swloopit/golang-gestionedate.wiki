@@ -1,6 +1,6 @@
 il problema di dover ottenere il numero di giorni in un mese
 
-go`
+``` go
 package main
 
 import(
@@ -9,6 +9,7 @@ import(
 )
 
 func main(){
+/*stampa il numero di giorni di aprile = 4  */
 fmt.Println(gestionedate.OttieniNumeroDiGiorniInUnMese(2019,4))
 }
 `
